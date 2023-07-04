@@ -1,7 +1,7 @@
 Welcome to the graph_gallery wiki!
 
 TODO:
-* [] Prototype place a bunch of circles on the screen by coordinate, with text inside
+* [+] Prototype place a bunch of circles on the screen by coordinate, with text inside
 * [] Prototype connect with lines using leader-line
 * [] Read CSS in JS
 * [] Store locations of spheres .csv, read it
