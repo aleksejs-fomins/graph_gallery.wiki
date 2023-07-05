@@ -9,8 +9,10 @@ TODO:
 * [+] Add names to .csv, spawn with names
 * [+] Add a few folders with fake images
 * [+] Add urls to .csv
-* [] Auto-get list of objects from folder
-* [] Implement overlay with auto-spawned images and videos from folders
+* [-] Auto-get list of objects from folder
+* [+] Implement overlay with auto-spawned images and videos from folders
+    * [] Implement videos
+    * [] Implement edge-response
 * [+] Add grass backgroud
 * [+] Add rounded corners to boxes, make white BG
 * [] Add on-hover effects to emphasize what is clickable 
